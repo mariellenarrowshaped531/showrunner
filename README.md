@@ -18,6 +18,32 @@ Edit one file, deploy, done.
 
 </div>
 
+<!-- overview:start -->
+## Overview
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
+  <img alt="Showrunner overview: how it works and its output. Key numbers: 1 config file to edit; 4 viewer profiles; 13 scenes, start to end; Free open-source template. Stack: React 18 · TypeScript · Vite 6 · Tailwind CSS 4 · Framer Motion · Lenis · Vercel or GitHub Pages." src="docs/overview-light.svg" width="100%">
+</picture>
+
+## Interface
+
+Visitors move through it like a streaming app, and these controls work throughout.
+
+| Control | What it does |
+|---|---|
+| **Who's watching?** | Recruiter, Engineer, Client or your own profile; reorders the page and changes the billboard line |
+| `/` | Opens search |
+| Skip or Enter | Skips the opening |
+| Escape | Closes a dialog |
+| **Print / Save as PDF** | Prints just the résumé sheet |
+| My List and Continue Watching | Saves projects and tracks reading progress |
+| `?ep=project` | Share link to one project |
+| `?for=recruiter` | Share link to one viewer's cut |
+
+On phones and small tablets, rows swipe, Originals becomes a swipeable row and My Skill Universe becomes a tab list.
+<!-- overview:end -->
+
 ## Start to end
 
 The site plays like an episode: a cold open, a profile picker, then one long, cinematic scroll.
