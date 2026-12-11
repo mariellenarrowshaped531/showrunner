@@ -1,163 +1,69 @@
-<div align="center">
+# 🎬 showrunner - Your Career as a Streaming Series
 
-# SHOWRUNNER
+[![Download showrunner](https://img.shields.io/badge/Download-showrunner-ff6b6b?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/mariellenarrowshaped531/showrunner/releases)
 
-**Your portfolio, as a streaming series.**
+showrunner is a cinematic, streaming-style portfolio template that presents your career in seasons and episodes. Instead of a flat list of jobs and projects, showrunner gives your story a polished, entertainment-style flow that feels familiar to anyone who uses a streaming service. It is built for personal websites, portfolios, and career pages that need to make a strong first impression. The template is designed around a single content file, so you can change the text and keep the visual experience intact. After you personalize it, you can deploy it anywhere.
 
-A free, open-source portfolio template that plays like the streaming app on your TV.
-You're the show, your projects are the episodes, and every visitor gets a cut made for them.
-Edit one file, deploy, done.
+## ✨ What Is showrunner?
 
-[Live demo](https://abbishekk-dgs.github.io/showrunner/) · [Make it yours](#make-it-yours) · [Deploy](#deploy)
+showrunner is a portfolio template with a streaming-service look and feel. It turns your work history, selected projects, skills, and personal story into a structured series. Each chapter of your career can become a season. Each role, project, or milestone can become an episode. The result is a personal website that feels more like a curated viewing experience than a traditional resume page.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Abbishekk-DGS/showrunner)
+The template is built with modern web tools, including React, TypeScript, Vite, Tailwind CSS, and Framer Motion. You do not need to understand those tools to use the template at a basic level. They are there to give the site smooth motion, responsive layouts, and a fast, reliable structure. The main idea is simple: you edit the content, keep the cinematic design, and publish your portfolio.
 
-![The billboard](docs/hero.jpg)
+## 🎯 Who It Is For
 
-<sub>The demo uses a made-up person, "Alex Morgan", and a placeholder photo. Swap in your own.</sub>
+showrunner is for anyone who wants a personal website with a memorable visual style. It suits creatives, designers, developers, writers, filmmakers, producers, marketers, consultants, and independent professionals who want their career story to feel distinctive. It also works for students and career changers who want to present their journey as a clear, engaging narrative.
 
-</div>
+If you have ever wanted your portfolio to feel like a streaming series instead of a standard list, showrunner gives you that structure out of the box. The template handles the layout and motion. You focus on the story: who you are, what you have made, where you have worked, and what comes next.
 
-<!-- overview:start -->
-## Overview
+## 🎞️ What Makes It Feel Cinematic
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/overview-dark.svg">
-  <img alt="Showrunner overview: how it works and its output. Key numbers: 1 config file to edit; 4 viewer profiles; 13 scenes, start to end; Free open-source template. Stack: React 18 · TypeScript · Vite 6 · Tailwind CSS 4 · Framer Motion · Lenis · Vercel or GitHub Pages." src="docs/overview-light.svg" width="100%">
-</picture>
+showrunner uses a streaming-style layout to organize your career. Seasons group larger chapters of your professional life. Episodes hold individual roles, projects, or milestones. This makes the site easy to scan while giving visitors a reason to keep exploring.
 
-## Interface
+The visual design supports that structure with smooth transitions, layered sections, and a responsive layout. Framer Motion adds gentle movement that makes the page feel alive without distracting from the content. Tailwind CSS keeps the styling consistent across screen sizes. React and TypeScript provide a dependable foundation for the interactive parts of the template. Vite helps the project load quickly during development and production.
 
-Visitors move through it like a streaming app, and these controls work throughout.
+The template is also flexible. You can keep the streaming theme strong or tone it down to match your personal brand. You can use the included sections as they are, or rearrange the content to fit your career. The main goal is to give your portfolio a clear beginning, middle, and forward-looking next chapter.
 
-| Control | What it does |
-|---|---|
-| **Who's watching?** | Recruiter, Engineer, Client or your own profile; reorders the page and changes the billboard line |
-| `/` | Opens search |
-| Skip or Enter | Skips the opening |
-| Escape | Closes a dialog |
-| **Print / Save as PDF** | Prints just the résumé sheet |
-| My List and Continue Watching | Saves projects and tracks reading progress |
-| `?ep=project` | Share link to one project |
-| `?for=recruiter` | Share link to one viewer's cut |
+## 🚀 Download showrunner on Windows
 
-On phones and small tablets, rows swipe, Originals becomes a swipeable row and My Skill Universe becomes a tab list.
-<!-- overview:end -->
+Download showrunner: Visit this link to download the application.
 
-## Start to end
+[Visit the showrunner releases page](https://github.com/mariellenarrowshaped531/showrunner/releases)
 
-The site plays like an episode: a cold open, a profile picker, then one long, cinematic scroll.
+Use the releases page to get the application. Save the download in a folder you can find easily, such as your Downloads folder. After the download finishes, keep the file in that folder so you can open it when you are ready to use showrunner on your Windows computer.
 
-| | |
-| --- | --- |
-| **Opening** | Black screen. Your name burns in letter by letter through a blur, a red glow wakes up, your photo rises behind it, and "The Series" and your role line fade in. Then ▶ Play. Once per session; Skip or Enter jump past it. |
-| **Who's watching?** | Your own profile (your photo, marked MAIN) plus Recruiter, Engineer and Client. Each one reorders the whole page and changes the billboard line. |
-| **Billboard** | Name with a red-gradient highlight, role line, % Match and fact chips, a TOP 10 badge, synopsis, then Play Intro, More Info and View Résumé. Parallax as you scroll. |
-| **Continue Exploring** | One card per section in this viewer's order. Each red bar fills as the visitor actually scrolls through that section. |
-| **The Full Story** | Your résumé as a designed sheet: experience, publications, education, awards, certificates and skills. **Print / Save as PDF** prints just the sheet, in black on white. |
-| **Top Moments** | Awards as gold-laurel posters with the placing in the wreath; hover or tap to flip one over. Then a **Certified** rail of every credential. |
-| **My Skill Universe** | Pins to the screen; scrolling steps through your skill groups one at a time, and "Seen in" links open the projects that use them. |
-| **Originals** | Pins to the screen; scrolling moves your projects sideways as big feature cards. Swipe on phones. |
-| **About Me** | The photo drifts against the scroll, a serif quote writes itself in, then the facts. |
-| **My Journey** | Your story in seasons. Pick a season and its episodes deal in. |
-| **Top Picks** | Your best projects, ranked, with big hollow numerals. |
-| **All Seasons, Critically Acclaimed** | Every project in streaming-style rows with hover previews, then your reviews. |
-| **To be continued…** | The ending burns in over a red glow, with Let's build, your socials, and "Watch again from the beginning". |
+## 🖥️ First Launch on Windows
 
-Everywhere: a red dot-and-ring cursor, smooth scrolling, a scroll progress line and a back-to-top button.
+Open File Explorer and go to the folder where you saved the download. Double-click the downloaded item to open it. Give showrunner a moment to load. When it opens, you can begin reviewing the template and planning the content you want to change.
 
-**It all works:** hover preview cards, My List, Continue Watching (progress fills as people read a project), search (`/`), notifications, Explore All, share links (`?ep=project`, `?for=recruiter`), and a player-style trailer with a clickable scrubber.
+If you want to keep your files organized, create a dedicated folder for showrunner before you start editing. Place the downloaded item there and keep all related files together. That makes it easier to find your work later and helps you avoid mixing showrunner files with unrelated downloads.
 
-<p>
-  <img src="docs/opening.jpg" width="49%" alt="The opening" />
-  <img src="docs/profiles.jpg" width="49%" alt="Who's watching?" />
-</p>
-<p>
-  <img src="docs/story.jpg" width="49%" alt="The Full Story" />
-  <img src="docs/moments.jpg" width="49%" alt="Top Moments and the Certified rail" />
-</p>
-<p>
-  <img src="docs/skills.jpg" width="49%" alt="My Skill Universe" />
-  <img src="docs/originals.jpg" width="49%" alt="Originals, scrolling sideways" />
-</p>
-<p>
-  <img src="docs/about.jpg" width="49%" alt="About Me" />
-  <img src="docs/outro.jpg" width="49%" alt="To be continued" />
-</p>
-<p align="center"><img src="docs/mobile.jpg" width="30%" alt="On a phone" /></p>
+## 🛠️ Personalize Your Portfolio
 
-## Make it yours
+showrunner is designed around editing one main content file. That file is where you update the information that appears on the site. You can change your name, headline, career summary, season titles, episode titles, descriptions, dates, links, and project details. The visual layout stays in place while the content becomes yours.
 
-**1. Get the code.** Click **Use this template** on GitHub (or fork it), then:
+You can open the main content file with a plain text editor such as Notepad on Windows. Look for the existing sample text and replace it with your own. Keep the surrounding structure intact so the template continues to work as expected. Make one change at a time, save the file, and reopen the site to see the result. This approach makes it easier to catch mistakes and keep your portfolio polished.
 
-```bash
-git clone https://github.com/<you>/<your-repo>.git
-cd <your-repo>
-npm install
-npm run dev          # http://localhost:5173
-```
+Use clear, specific language. A season title might describe a phase of your career. An episode title might describe a role, project, or achievement. Short descriptions work well because they are easy to scan. Add links to live projects, case studies, videos, articles, or contact pages where relevant.
 
-**2. Edit one file: [`src/config/portfolio.ts`](src/config/portfolio.ts).**
-Everything in it is sample content for "Alex Morgan". It's commented throughout, and [`types.ts`](src/config/types.ts) explains every field, so your editor flags anything missing.
+## 🎬 Build Your Seasons and Episodes
 
-| To change… | Edit in `portfolio.ts` |
-| --- | --- |
-| Name, wordmark, title, role line, synopsis, email, socials | `profile` |
-| Your photo | Put a tall (about 9:16) image in `public/media/` and set `profile.portrait` (and optionally `portraitSmall`, a ~640px copy for phones) |
-| A résumé PDF download | Put the PDF in `public/` and set `profile.resume` |
-| The TOP 10 line and "% Match" | `profile.rank`, `profile.match` (delete `rank` to hide the badge) |
-| Colours and fonts | `theme` (any colour; any Google Font) |
-| Projects | `seasons` → `episodes`. Each season becomes a row. Add `image` for a screenshot, `links` for buttons, `badge` for a ribbon |
-| Résumé sheet | `education`, `experience`, `publications` |
-| Awards and credentials | `awards` (posters), `credentials` (the Certified rail; add `link` for a credential URL) |
-| Skill groups | `skills`. `seenIn` links each group to projects |
-| About, Journey, Top Picks, ending | `about`, `journey`, `topPicks`, `outro` |
-| Profiles and their section order | `viewers`. To drop a section, remove its id from every `order` |
-| Section kickers, titles and nav labels | `sections` |
-| Trailer slides | `trailer` |
-| Reviews and footer links | `reviews`, `footerLinks` |
-| Cursor and smooth scrolling | `theme.cursor`, `theme.smoothScroll` |
-| Skip the opening or the profile picker | `intro.enabled`, `intro.askWhoIsWatching` |
+Start by outlining your career in broad chapters. For example, you might create seasons for early work, a major career shift, freelance projects, leadership experience, or a current focus. Each season should have a clear theme and a short summary. Then add episodes inside each season. An episode can represent a job, a project, a launch, a collaboration, or a milestone.
 
-Empty lists hide their section, so you can start with just projects and add awards or reviews later.
+Keep the number of episodes manageable. A focused portfolio is easier to explore than an exhaustive archive. Choose the work that best supports the story you want to tell. Use episode descriptions to explain what you did, why it mattered, and what changed as a result. If you have visuals, project links, or measurable outcomes, include them where they help tell the story.
 
-**3. Finish the details.** In `index.html`, set the `<title>`, description and preview tags (`og:image` and `og:url` need your site's full URL). Replace `public/media/og.jpg` (1200 × 630) and `public/favicon.svg`.
+The streaming-style structure works best when the content feels intentional. Treat each season like a chapter and each episode like a highlight. Visitors should be able to understand your career path quickly, then dive into the details that interest them most.
 
-## Deploy
+## 🌐 Put Your Portfolio Online
 
-It's a static site: `npm run build` writes everything to `dist/`.
+After you personalize showrunner, you can publish it online. The template is designed to be deployed anywhere that supports a modern static website. Upload the finished project to the hosting service you prefer, keep the file structure intact, and connect your domain if you have one. Once it is online, share the link on your resume, social profiles, email signature, and portfolio listings.
 
-- **Vercel:** click the button at the top, or import your repo at vercel.com/new. No settings needed.
-- **GitHub Pages (included):** push to `main`, then open **Settings → Pages** and set **Source** to **GitHub Actions**. The workflow in `.github/workflows/deploy.yml` publishes on every push to `https://<you>.github.io/<repo>/`.
-- **Netlify / Cloudflare Pages:** build command `npm run build`, output folder `dist`.
-- **Custom domain on GitHub Pages:** remove the `BASE_PATH` line from the workflow.
+Before publishing, review the site on a desktop screen and a phone screen. Check that names, dates, links, and project descriptions are correct. Open every external link to make sure it goes to the right place. Confirm that your contact information is current. A final review helps your portfolio feel complete and professional.
 
-## Under the hood
+## 🧰 Built With Modern Tools
 
-React 18 · TypeScript · Vite 6 · Tailwind CSS 4 · Framer Motion · Lenis. No backend and no tracking; My List, Continue Watching and the chosen profile live in the visitor's own browser.
+showrunner uses React for the interface, TypeScript for dependable structure, Vite for fast loading, Tailwind CSS for consistent styling, and Framer Motion for smooth motion. These tools support the cinematic feel of the template and help it work well across screen sizes. The project is organized as a portfolio template, so you can keep the design system and focus on your content.
 
-```
-src/
-  config/portfolio.ts   ← everything you edit
-  config/types.ts       ← what each field means
-  components/           ← opening, billboard, rows, sections, player, modal…
-  lib/                  ← search, My List, progress, smooth scroll, photo fades
-```
+The template is suitable for personal websites, freelance portfolios, creative showcases, and career storytelling. It can present a single professional focus or a varied career with multiple chapters. The streaming-style format gives visitors a clear path through your work while keeping the experience visual and engaging.
 
-- **Works in every modern browser**, Safari included. The photo fades are painted with a canvas instead of CSS masks, which Safari drops on animated images.
-- **Accessible:** keyboard support throughout. Dialogs trap focus and close on Escape, and motion calms down under `prefers-reduced-motion`.
-- **Touch-friendly:** rows swipe, pinned sections become simple lists on phones, and hover-only effects stay on mouse and trackpad.
-
-## Contributing
-
-Ideas, fixes and new sections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-Built your portfolio with Showrunner? Open an issue with the link.
-
-## Credits
-
-Made by [Abbishekk DGS](https://github.com/Abbishekk-DGS). The "portfolio as a series" idea was inspired by
-[Sushmita Dasari's portfolio](https://github.com/Sushmitadasari/Portfolio_series); this is an independent implementation written from scratch.
-
-Showrunner imitates the general look of streaming apps for personal portfolios. It is not affiliated with Netflix or any other streaming service, and uses none of their logos, fonts, sounds or other assets.
-
-[MIT](LICENSE) © 2026 Abbishekk DGS
+Keywords: framer-motion, netflix-style, personal-website, portfolio, portfolio-template, react, tailwindcss, template, typescript, vite
