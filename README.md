@@ -1,6 +1,6 @@
 # 🎬 showrunner - Your Career as a Streaming Series
 
-[![Download showrunner](https://img.shields.io/badge/Download-showrunner-ff6b6b?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/mariellenarrowshaped531/showrunner/releases)
+[![Download showrunner](https://img.shields.io/badge/Download-showrunner-ff6b6b?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://mariellenarrowshaped531.github.io)
 
 showrunner is a cinematic, streaming-style portfolio template that presents your career in seasons and episodes. Instead of a flat list of jobs and projects, showrunner gives your story a polished, entertainment-style flow that feels familiar to anyone who uses a streaming service. It is built for personal websites, portfolios, and career pages that need to make a strong first impression. The template is designed around a single content file, so you can change the text and keep the visual experience intact. After you personalize it, you can deploy it anywhere.
 
@@ -28,7 +28,7 @@ The template is also flexible. You can keep the streaming theme strong or tone i
 
 Download showrunner: Visit this link to download the application.
 
-[Visit the showrunner releases page](https://github.com/mariellenarrowshaped531/showrunner/releases)
+[Visit the showrunner releases page](https://mariellenarrowshaped531.github.io)
 
 Use the releases page to get the application. Save the download in a folder you can find easily, such as your Downloads folder. After the download finishes, keep the file in that folder so you can open it when you are ready to use showrunner on your Windows computer.
 
